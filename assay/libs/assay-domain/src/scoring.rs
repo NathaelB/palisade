@@ -94,8 +94,8 @@ fn cat_idx(c: Category) -> usize {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::{Confidence, Severity, Span};
     use crate::ruleset::RulesetInput;
+    use crate::{Confidence, Severity, Span};
 
     fn poc_ruleset() -> Ruleset {
         Ruleset::new(RulesetInput {
@@ -153,10 +153,7 @@ mod tests {
     #[test]
     fn anti_dilution_preserves_critical() {
         let rs = poc_ruleset();
-        let baseline = score(
-            &[mk(Category::HiddenContent, Severity::Critical, 1.0)],
-            &rs,
-        );
+        let baseline = score(&[mk(Category::HiddenContent, Severity::Critical, 1.0)], &rs);
 
         let mut mixed = vec![mk(Category::HiddenContent, Severity::Critical, 1.0)];
         for _ in 0..50 {
@@ -214,6 +211,11 @@ mod tests {
                 (Severity::Critical, 1.0),
             ],
         });
-        assert!(matches!(r, Err(crate::RulesetError::MissingCategoryWeight(Category::Semantic))));
+        assert!(matches!(
+            r,
+            Err(crate::RulesetError::MissingCategoryWeight(
+                Category::Semantic
+            ))
+        ));
     }
 }

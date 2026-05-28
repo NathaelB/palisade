@@ -51,11 +51,7 @@ async fn post_dirty_findings_yields_score_100() {
 async fn empty_findings_yields_score_zero() {
     let app = assay_server::build_app();
     let res = app
-        .oneshot(
-            Request::post("/")
-                .body(Body::from("[]"))
-                .unwrap(),
-        )
+        .oneshot(Request::post("/").body(Body::from("[]")).unwrap())
         .await
         .unwrap();
     assert_eq!(res.status(), StatusCode::OK);
@@ -68,11 +64,7 @@ async fn empty_findings_yields_score_zero() {
 async fn invalid_json_returns_400() {
     let app = assay_server::build_app();
     let res = app
-        .oneshot(
-            Request::post("/")
-                .body(Body::from("{not json"))
-                .unwrap(),
-        )
+        .oneshot(Request::post("/").body(Body::from("{not json")).unwrap())
         .await
         .unwrap();
     assert_eq!(res.status(), StatusCode::BAD_REQUEST);

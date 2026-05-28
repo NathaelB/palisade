@@ -16,7 +16,10 @@ pub enum OutputFormat {
 }
 
 #[derive(Debug, Parser)]
-#[command(name = "assay", about = "Scoring component for a prompt-injection guard")]
+#[command(
+    name = "assay",
+    about = "Scoring component for a prompt-injection guard"
+)]
 pub struct Config {
     #[arg(long, env = "ASSAY_RULESET_SOURCE", value_enum, default_value_t = RulesetSource::Embedded)]
     pub ruleset_source: RulesetSource,

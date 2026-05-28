@@ -63,11 +63,7 @@ async fn http_matches_cli_on_dirty_fixture() {
     let raw = std::fs::read_to_string(fixture_path("06_contract_with_injections.md")).unwrap();
 
     let res = app
-        .oneshot(
-            Request::post("/")
-                .body(Body::from(raw.clone()))
-                .unwrap(),
-        )
+        .oneshot(Request::post("/").body(Body::from(raw.clone())).unwrap())
         .await
         .unwrap();
     let bytes = to_bytes(res.into_body(), 4 << 20).await.unwrap();

@@ -22,7 +22,10 @@ impl OnOff {
 }
 
 #[derive(Debug, Parser)]
-#[command(name = "forage", about = "Detection component for a prompt-injection guard")]
+#[command(
+    name = "forage",
+    about = "Detection component for a prompt-injection guard"
+)]
 pub struct Config {
     #[arg(long, env = "FORAGE_INPUT")]
     pub input: Option<PathBuf>,

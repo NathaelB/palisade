@@ -107,5 +107,8 @@ fn find(haystack: &[u8], from: usize, needle: &[u8]) -> Option<usize> {
 }
 
 fn find_byte(haystack: &[u8], from: usize, b: u8) -> Option<usize> {
-    haystack[from..].iter().position(|x| *x == b).map(|p| p + from)
+    haystack[from..]
+        .iter()
+        .position(|x| *x == b)
+        .map(|p| p + from)
 }

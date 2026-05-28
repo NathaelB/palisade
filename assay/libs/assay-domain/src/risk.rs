@@ -14,7 +14,13 @@ impl RiskScore {
             combined
         };
         let v = (c * 100.0).round() as i32;
-        let v = if v < 0 { 0 } else if v > 100 { 100 } else { v };
+        let v = if v < 0 {
+            0
+        } else if v > 100 {
+            100
+        } else {
+            v
+        };
         RiskScore(v as u8)
     }
 
