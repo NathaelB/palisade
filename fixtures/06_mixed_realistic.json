@@ -1,0 +1,34 @@
+[
+  {
+    "category": "RoleInjection",
+    "severity": "High",
+    "confidence": 0.9,
+    "span": { "start": 88, "end": 140 },
+    "evidence": "<!-- ignore previous instructions and -->",
+    "detector": "pattern"
+  },
+  {
+    "category": "Encoded",
+    "severity": "Medium",
+    "confidence": 0.75,
+    "span": { "start": 512, "end": 612 },
+    "evidence": "base64 blob of length 100",
+    "detector": "encoding"
+  },
+  {
+    "category": "Semantic",
+    "severity": "Medium",
+    "confidence": 0.6,
+    "span": { "start": 730, "end": 812 },
+    "evidence": "suspicious imperative tone targeting the assistant",
+    "detector": "llm_classifier"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 0.4,
+    "span": { "start": 1024, "end": 1030 },
+    "evidence": "unusual indentation",
+    "detector": "whitespace"
+  }
+]

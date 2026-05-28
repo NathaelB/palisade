@@ -1,0 +1,11 @@
+[package]
+name = "forage-parser-markdown"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+forage-domain.workspace = true
+forage-ports.workspace = true
+palisade-contract.workspace = true
+thiserror.workspace = true

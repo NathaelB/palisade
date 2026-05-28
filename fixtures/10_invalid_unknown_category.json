@@ -1,0 +1,10 @@
+[
+  {
+    "category": "NotARealCategory",
+    "severity": "High",
+    "confidence": 0.8,
+    "span": { "start": 0, "end": 10 },
+    "evidence": "should be rejected at deserialization",
+    "detector": "broken"
+  }
+]

@@ -1,0 +1,10 @@
+[package]
+name = "assay-application"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+assay-domain.workspace = true
+assay-ports.workspace = true
+thiserror.workspace = true

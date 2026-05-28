@@ -1,0 +1,12 @@
+[package]
+name = "assay-io"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+assay-domain.workspace = true
+palisade-wire.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

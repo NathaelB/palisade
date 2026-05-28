@@ -1,0 +1,21 @@
+[package]
+name = "forage-cli"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "forage"
+path = "src/main.rs"
+
+[dependencies]
+forage-domain.workspace = true
+forage-ports.workspace = true
+forage-application.workspace = true
+forage-normalizer-unicode.workspace = true
+forage-parser-markdown.workspace = true
+forage-patterns-embedded.workspace = true
+forage-config.workspace = true
+palisade-contract.workspace = true
+palisade-wire.workspace = true
+thiserror.workspace = true

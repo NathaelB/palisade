@@ -1,0 +1,18 @@
+[
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 0.4,
+    "span": { "start": 12, "end": 18 },
+    "evidence": "trailing whitespace",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 0.3,
+    "span": { "start": 220, "end": 224 },
+    "evidence": "double newline",
+    "detector": "whitespace"
+  }
+]

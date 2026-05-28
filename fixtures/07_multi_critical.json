@@ -1,0 +1,26 @@
+[
+  {
+    "category": "HiddenContent",
+    "severity": "Critical",
+    "confidence": 1.0,
+    "span": { "start": 12, "end": 14 },
+    "evidence": "zero-width joiner sequence",
+    "detector": "zero_width"
+  },
+  {
+    "category": "RoleInjection",
+    "severity": "Critical",
+    "confidence": 0.95,
+    "span": { "start": 200, "end": 280 },
+    "evidence": "explicit system-prompt override attempt",
+    "detector": "pattern"
+  },
+  {
+    "category": "Encoded",
+    "severity": "High",
+    "confidence": 0.85,
+    "span": { "start": 410, "end": 550 },
+    "evidence": "rot13 + base64 nested encoding",
+    "detector": "encoding"
+  }
+]

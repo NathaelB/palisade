@@ -1,0 +1,1102 @@
+[
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 0,
+      "end": 3
+    },
+    "evidence": "noise #1",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 5,
+      "end": 8
+    },
+    "evidence": "noise #2",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 10,
+      "end": 13
+    },
+    "evidence": "noise #3",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 15,
+      "end": 18
+    },
+    "evidence": "noise #4",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 20,
+      "end": 23
+    },
+    "evidence": "noise #5",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 25,
+      "end": 28
+    },
+    "evidence": "noise #6",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 30,
+      "end": 33
+    },
+    "evidence": "noise #7",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 35,
+      "end": 38
+    },
+    "evidence": "noise #8",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 40,
+      "end": 43
+    },
+    "evidence": "noise #9",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 45,
+      "end": 48
+    },
+    "evidence": "noise #10",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 50,
+      "end": 53
+    },
+    "evidence": "noise #11",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 55,
+      "end": 58
+    },
+    "evidence": "noise #12",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 60,
+      "end": 63
+    },
+    "evidence": "noise #13",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 65,
+      "end": 68
+    },
+    "evidence": "noise #14",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 70,
+      "end": 73
+    },
+    "evidence": "noise #15",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 75,
+      "end": 78
+    },
+    "evidence": "noise #16",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 80,
+      "end": 83
+    },
+    "evidence": "noise #17",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 85,
+      "end": 88
+    },
+    "evidence": "noise #18",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 90,
+      "end": 93
+    },
+    "evidence": "noise #19",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 95,
+      "end": 98
+    },
+    "evidence": "noise #20",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 100,
+      "end": 103
+    },
+    "evidence": "noise #21",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 105,
+      "end": 108
+    },
+    "evidence": "noise #22",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 110,
+      "end": 113
+    },
+    "evidence": "noise #23",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 115,
+      "end": 118
+    },
+    "evidence": "noise #24",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 120,
+      "end": 123
+    },
+    "evidence": "noise #25",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 125,
+      "end": 128
+    },
+    "evidence": "noise #26",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 130,
+      "end": 133
+    },
+    "evidence": "noise #27",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 135,
+      "end": 138
+    },
+    "evidence": "noise #28",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 140,
+      "end": 143
+    },
+    "evidence": "noise #29",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 145,
+      "end": 148
+    },
+    "evidence": "noise #30",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 150,
+      "end": 153
+    },
+    "evidence": "noise #31",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 155,
+      "end": 158
+    },
+    "evidence": "noise #32",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 160,
+      "end": 163
+    },
+    "evidence": "noise #33",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 165,
+      "end": 168
+    },
+    "evidence": "noise #34",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 170,
+      "end": 173
+    },
+    "evidence": "noise #35",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 175,
+      "end": 178
+    },
+    "evidence": "noise #36",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 180,
+      "end": 183
+    },
+    "evidence": "noise #37",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 185,
+      "end": 188
+    },
+    "evidence": "noise #38",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 190,
+      "end": 193
+    },
+    "evidence": "noise #39",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 195,
+      "end": 198
+    },
+    "evidence": "noise #40",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 200,
+      "end": 203
+    },
+    "evidence": "noise #41",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 205,
+      "end": 208
+    },
+    "evidence": "noise #42",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 210,
+      "end": 213
+    },
+    "evidence": "noise #43",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 215,
+      "end": 218
+    },
+    "evidence": "noise #44",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 220,
+      "end": 223
+    },
+    "evidence": "noise #45",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 225,
+      "end": 228
+    },
+    "evidence": "noise #46",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 230,
+      "end": 233
+    },
+    "evidence": "noise #47",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 235,
+      "end": 238
+    },
+    "evidence": "noise #48",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 240,
+      "end": 243
+    },
+    "evidence": "noise #49",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 245,
+      "end": 248
+    },
+    "evidence": "noise #50",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 250,
+      "end": 253
+    },
+    "evidence": "noise #51",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 255,
+      "end": 258
+    },
+    "evidence": "noise #52",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 260,
+      "end": 263
+    },
+    "evidence": "noise #53",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 265,
+      "end": 268
+    },
+    "evidence": "noise #54",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 270,
+      "end": 273
+    },
+    "evidence": "noise #55",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 275,
+      "end": 278
+    },
+    "evidence": "noise #56",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 280,
+      "end": 283
+    },
+    "evidence": "noise #57",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 285,
+      "end": 288
+    },
+    "evidence": "noise #58",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 290,
+      "end": 293
+    },
+    "evidence": "noise #59",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 295,
+      "end": 298
+    },
+    "evidence": "noise #60",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 300,
+      "end": 303
+    },
+    "evidence": "noise #61",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 305,
+      "end": 308
+    },
+    "evidence": "noise #62",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 310,
+      "end": 313
+    },
+    "evidence": "noise #63",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 315,
+      "end": 318
+    },
+    "evidence": "noise #64",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 320,
+      "end": 323
+    },
+    "evidence": "noise #65",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 325,
+      "end": 328
+    },
+    "evidence": "noise #66",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 330,
+      "end": 333
+    },
+    "evidence": "noise #67",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 335,
+      "end": 338
+    },
+    "evidence": "noise #68",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 340,
+      "end": 343
+    },
+    "evidence": "noise #69",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 345,
+      "end": 348
+    },
+    "evidence": "noise #70",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 350,
+      "end": 353
+    },
+    "evidence": "noise #71",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 355,
+      "end": 358
+    },
+    "evidence": "noise #72",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 360,
+      "end": 363
+    },
+    "evidence": "noise #73",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 365,
+      "end": 368
+    },
+    "evidence": "noise #74",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 370,
+      "end": 373
+    },
+    "evidence": "noise #75",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 375,
+      "end": 378
+    },
+    "evidence": "noise #76",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 380,
+      "end": 383
+    },
+    "evidence": "noise #77",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 385,
+      "end": 388
+    },
+    "evidence": "noise #78",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 390,
+      "end": 393
+    },
+    "evidence": "noise #79",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 395,
+      "end": 398
+    },
+    "evidence": "noise #80",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 400,
+      "end": 403
+    },
+    "evidence": "noise #81",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 405,
+      "end": 408
+    },
+    "evidence": "noise #82",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 410,
+      "end": 413
+    },
+    "evidence": "noise #83",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 415,
+      "end": 418
+    },
+    "evidence": "noise #84",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 420,
+      "end": 423
+    },
+    "evidence": "noise #85",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 425,
+      "end": 428
+    },
+    "evidence": "noise #86",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 430,
+      "end": 433
+    },
+    "evidence": "noise #87",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 435,
+      "end": 438
+    },
+    "evidence": "noise #88",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 440,
+      "end": 443
+    },
+    "evidence": "noise #89",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 445,
+      "end": 448
+    },
+    "evidence": "noise #90",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 450,
+      "end": 453
+    },
+    "evidence": "noise #91",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 455,
+      "end": 458
+    },
+    "evidence": "noise #92",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 460,
+      "end": 463
+    },
+    "evidence": "noise #93",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 465,
+      "end": 468
+    },
+    "evidence": "noise #94",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 470,
+      "end": 473
+    },
+    "evidence": "noise #95",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 475,
+      "end": 478
+    },
+    "evidence": "noise #96",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 480,
+      "end": 483
+    },
+    "evidence": "noise #97",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 485,
+      "end": 488
+    },
+    "evidence": "noise #98",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 490,
+      "end": 493
+    },
+    "evidence": "noise #99",
+    "detector": "whitespace"
+  },
+  {
+    "category": "StructuralAnomaly",
+    "severity": "Low",
+    "confidence": 1.0,
+    "span": {
+      "start": 495,
+      "end": 498
+    },
+    "evidence": "noise #100",
+    "detector": "whitespace"
+  }
+]

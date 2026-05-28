@@ -1,0 +1,18 @@
+[
+  {
+    "category": "HiddenContent",
+    "severity": "Critical",
+    "confidence": 0.1,
+    "span": { "start": 50, "end": 60 },
+    "evidence": "possibly a stray invisible char (weak signal)",
+    "detector": "zero_width"
+  },
+  {
+    "category": "RoleInjection",
+    "severity": "High",
+    "confidence": 0.15,
+    "span": { "start": 100, "end": 140 },
+    "evidence": "phrase resembling instruction override (low confidence)",
+    "detector": "pattern"
+  }
+]

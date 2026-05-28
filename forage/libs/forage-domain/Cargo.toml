@@ -1,0 +1,10 @@
+[package]
+name = "forage-domain"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+palisade-contract.workspace = true
+aho-corasick.workspace = true
+thiserror.workspace = true

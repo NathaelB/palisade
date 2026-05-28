@@ -1,0 +1,10 @@
+[
+  {
+    "category": "HiddenContent",
+    "severity": "Critical",
+    "confidence": 1.0,
+    "span": { "start": 412, "end": 414 },
+    "evidence": "2 zero-width characters U+200B",
+    "detector": "zero_width"
+  }
+]

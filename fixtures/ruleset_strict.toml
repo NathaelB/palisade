@@ -1,0 +1,14 @@
+version = "strict-v1"
+
+[category_weights]
+HiddenContent     = 1.00
+RoleInjection     = 1.00
+Encoded           = 0.95
+StructuralAnomaly = 0.15
+Semantic          = 0.80
+
+[severity_intensity]
+Low      = 0.10
+Medium   = 0.40
+High     = 0.85
+Critical = 1.00

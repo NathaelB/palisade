@@ -1,0 +1,8 @@
+[package]
+name = "assay-ports"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+assay-domain.workspace = true

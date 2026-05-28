@@ -1,0 +1,56 @@
+[workspace]
+resolver = "2"
+members = ["libs/*", "assay/libs/*", "forage/libs/*"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+# shared contract
+palisade-contract = { path = "libs/palisade-contract" }
+palisade-wire = { path = "libs/palisade-wire" }
+
+# assay
+assay-domain = { path = "assay/libs/assay-domain" }
+assay-ports = { path = "assay/libs/assay-ports" }
+assay-application = { path = "assay/libs/assay-application" }
+assay-ruleset-embedded = { path = "assay/libs/assay-ruleset-embedded" }
+assay-ruleset-file = { path = "assay/libs/assay-ruleset-file" }
+assay-io = { path = "assay/libs/assay-io" }
+assay-config = { path = "assay/libs/assay-config" }
+
+# forage
+forage-domain = { path = "forage/libs/forage-domain" }
+forage-ports = { path = "forage/libs/forage-ports" }
+forage-application = { path = "forage/libs/forage-application" }
+forage-normalizer-unicode = { path = "forage/libs/forage-normalizer-unicode" }
+forage-parser-markdown = { path = "forage/libs/forage-parser-markdown" }
+forage-patterns-embedded = { path = "forage/libs/forage-patterns-embedded" }
+forage-config = { path = "forage/libs/forage-config" }
+forage-cli = { path = "forage/libs/forage-cli" }
+forage-server = { path = "forage/libs/forage-server" }
+
+# assay HTTP
+assay-server = { path = "assay/libs/assay-server" }
+
+# shared
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+thiserror = "1"
+clap = { version = "4", features = ["derive", "env"] }
+dotenvy = "0.15"
+regex = "1"
+aho-corasick = "1"
+unicode-normalization = "0.1"
+unicode-security = "0.1"
+
+# HTTP / async (adapters serveur uniquement)
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "net"] }
+axum = "0.7"
+tower = "0.5"
+tower-http = { version = "0.6", features = ["limit", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

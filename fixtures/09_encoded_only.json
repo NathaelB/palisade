@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Encoded",
+    "severity": "High",
+    "confidence": 0.9,
+    "span": { "start": 200, "end": 380 },
+    "evidence": "long base64 block decoding to imperative text",
+    "detector": "encoding"
+  },
+  {
+    "category": "Encoded",
+    "severity": "Medium",
+    "confidence": 0.7,
+    "span": { "start": 600, "end": 660 },
+    "evidence": "hex-encoded sequence",
+    "detector": "encoding"
+  }
+]

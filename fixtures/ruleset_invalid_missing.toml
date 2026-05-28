@@ -1,0 +1,15 @@
+# Volontairement incomplet : la catégorie `Semantic` est absente.
+# Doit être rejeté à la construction (RulesetError::MissingCategoryWeight).
+version = "broken-v1"
+
+[category_weights]
+HiddenContent     = 1.00
+RoleInjection     = 0.95
+Encoded           = 0.85
+StructuralAnomaly = 0.30
+
+[severity_intensity]
+Low      = 0.20
+Medium   = 0.50
+High     = 0.80
+Critical = 1.00

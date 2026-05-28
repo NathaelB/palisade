@@ -1,0 +1,9 @@
+[package]
+name = "assay-ruleset-embedded"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+assay-domain.workspace = true
+assay-ports.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "assay-cli"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "assay"
+path = "src/main.rs"
+
+[dependencies]
+assay-domain.workspace = true
+assay-ports.workspace = true
+assay-application.workspace = true
+assay-ruleset-embedded.workspace = true
+assay-ruleset-file.workspace = true
+assay-io.workspace = true
+assay-config.workspace = true
+thiserror.workspace = true

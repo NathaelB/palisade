@@ -1,0 +1,9 @@
+[package]
+name = "forage-config"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+clap.workspace = true
+dotenvy.workspace = true

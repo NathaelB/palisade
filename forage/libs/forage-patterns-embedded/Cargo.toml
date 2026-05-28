@@ -1,0 +1,9 @@
+[package]
+name = "forage-patterns-embedded"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+forage-domain.workspace = true
+palisade-contract.workspace = true
